@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title></title>
+<style>
+  body {
+    background-color: #0000aa; /* синий экран BSOD */
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .bsod-text {
+    font-size: 2em;
+    white-space: pre-wrap;
+    opacity: 0;
+    animation: fadeIn 6s forwards, glitch 1s infinite;
+  }
+
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-20px); }
+    50% { opacity: 0.5; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes glitch {
+    0% { text-shadow: 2px 0 red; }
+    20% { text-shadow: -2px 0 cyan; }
+    40% { text-shadow: 2px 2px lime; }
+    60% { text-shadow: -2px -2px yellow; }
+    80% { text-shadow: 2px -2px magenta; }
+    100% { text-shadow: 0 0 #fff; }
+  }
+</style>
+</head>
+<body>
+<div class="bsod-text">
+BSOD (Blue Screen of Death) возникает,  
+когда система не может запустить файлы.  
+Это экран смерти системы,  
+но после перезагрузки всё может восстановиться.
+</div>
+</body>
+</html>
